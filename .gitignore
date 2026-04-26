@@ -11,4 +11,6 @@ data/audit.log.jsonl
 .vercel/
 tsconfig.tsbuildinfo
 *.tsbuildinfo
+# Local-only: portfolio strategy notes (not for the public repo)
+private/
 

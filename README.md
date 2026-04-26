@@ -89,7 +89,7 @@ Encounter "finished"
   Audit log row appended (SQLite)
 ```
 
-See [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for the longer version, [`docs/SAFETY.md`](./docs/SAFETY.md) for what this prototype is and isn't, and [`docs/DEMO_SCRIPT.md`](./docs/DEMO_SCRIPT.md) for the 60-second LinkedIn demo shot list.
+See [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) for the longer version, [`docs/SAFETY.md`](./docs/SAFETY.md) for what this prototype is and isn't, and [`docs/PROMPTS.md`](./docs/PROMPTS.md) for the four prompts the agent runs.
 
 ## Why this design
 
