@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+dist
+.env.local
+.env*.local
+data/audit.log.jsonl
+*.log
+.DS_Store
+.claude/
+.vercel/
+

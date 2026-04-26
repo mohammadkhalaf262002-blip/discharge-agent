@@ -1,0 +1,124 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "demo-patient-002",
+        "name": [{ "use": "official", "family": "Al-Hamdani", "given": ["Karim"] }],
+        "gender": "male",
+        "birthDate": "1978-09-02",
+        "communication": [
+          { "language": { "coding": [{ "system": "urn:ietf:bcp:47", "code": "ar-SA", "display": "Arabic" }] }, "preferred": true }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "demo-encounter-002",
+        "status": "finished",
+        "class": { "code": "IMP", "display": "inpatient encounter" },
+        "type": [{ "text": "Inpatient general medicine admission" }],
+        "subject": { "reference": "Patient/demo-patient-002", "display": "Karim Al-Hamdani" },
+        "period": { "start": "2026-04-19T22:00:00+03:00", "end": "2026-04-23T13:00:00+03:00" },
+        "reasonCode": [{ "text": "Community-acquired pneumonia, right lower lobe" }],
+        "hospitalization": {
+          "dischargeDisposition": { "coding": [{ "code": "home", "display": "Home" }] }
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "demo-cond-201",
+        "clinicalStatus": { "coding": [{ "code": "active" }] },
+        "code": { "text": "Community-acquired pneumonia (right lower lobe)" },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Condition",
+        "id": "demo-cond-202",
+        "clinicalStatus": { "coding": [{ "code": "active" }] },
+        "code": { "text": "Asthma" },
+        "subject": { "reference": "Patient/demo-patient-002" }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "demo-med-201",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": { "text": "Amoxicillin/clavulanate 875/125 mg tablet" },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "dosageInstruction": [{ "text": "1 tablet by mouth twice daily for 7 days" }]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "demo-med-202",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": { "text": "Azithromycin 250 mg tablet" },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "dosageInstruction": [{ "text": "1 tablet by mouth once daily for 5 days" }]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "demo-med-203",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": { "text": "Albuterol HFA inhaler" },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "dosageInstruction": [{ "text": "2 puffs every 4-6 hours as needed for shortness of breath" }]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "demo-obs-201",
+        "status": "final",
+        "code": { "coding": [{ "system": "http://loinc.org", "code": "8310-5", "display": "Body temperature" }] },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "effectiveDateTime": "2026-04-23T08:00:00+03:00",
+        "valueQuantity": { "value": 36.8, "unit": "Cel" }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "demo-obs-202",
+        "status": "final",
+        "code": { "coding": [{ "system": "http://loinc.org", "code": "2708-6", "display": "Oxygen saturation" }] },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "effectiveDateTime": "2026-04-23T08:00:00+03:00",
+        "valueQuantity": { "value": 96, "unit": "%" }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "demo-report-201",
+        "status": "final",
+        "code": { "text": "Chest X-ray, two views" },
+        "subject": { "reference": "Patient/demo-patient-002" },
+        "encounter": { "reference": "Encounter/demo-encounter-002" },
+        "effectiveDateTime": "2026-04-19T23:30:00+03:00",
+        "conclusion": "Right lower lobe consolidation consistent with pneumonia. No effusion. No pneumothorax."
+      }
+    }
+  ]
+}
