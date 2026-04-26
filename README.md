@@ -2,6 +2,8 @@
 
 AI-drafted discharge summaries, referral letters, follow-up tasks, and patient-friendly letters — built on **SMART on FHIR**, demoable with **zero API keys**.
 
+🔗 **Live demo:** [discharge-agent-ten.vercel.app](https://discharge-agent-ten.vercel.app) — pick the NSTEMI fixture and click *Generate discharge*.
+
 > **Drafts; clinician signs.** Synthetic data only in this demo. The agent never finalizes a document — a clinician reviews and signs everything.
 
 ## What it does
