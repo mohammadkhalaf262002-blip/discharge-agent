@@ -9,4 +9,6 @@ data/audit.log.jsonl
 .DS_Store
 .claude/
 .vercel/
+tsconfig.tsbuildinfo
+*.tsbuildinfo
 
